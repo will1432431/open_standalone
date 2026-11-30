@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Open Standalone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game">
+    <canvas id="map" aria-label="Strategy map"></canvas>
+
+    <header class="topbar">
+      <div class="brand">OPEN <strong>STANDALONE</strong></div>
+      <div class="resource"><span>◈</span><b id="gold">100</b></div>
+      <div class="resource"><span>⬟</span><b id="population">20</b></div>
+      <div class="resource"><span>⚔</span><b id="army">20</b></div>
+      <button id="newGame" type="button">New game</button>
+    </header>
+
+    <aside class="panel left-panel">
+      <h2>Territories</h2>
+      <div id="territoryCount">1 / 80</div>
+      <div class="divider"></div>
+      <label>Troop strength</label>
+      <input id="troops" type="range" min="1" max="20" value="5" />
+      <div class="slider-value" id="troopValue">5 troops</div>
+    </aside>
+
+    <aside class="panel right-panel">
+      <h2>Nation</h2>
+      <div class="nation"><i></i><b id="nationName">Azure Republic</b></div>
+      <div class="stat-row"><span>Income</span><b id="income">+3</b></div>
+      <div class="stat-row"><span>Power</span><b id="power">20</b></div>
+      <div class="divider"></div>
+      <button id="autoExpand" class="action" type="button">▶ Auto expand</button>
+    </aside>
+
+    <div id="message" role="status"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
