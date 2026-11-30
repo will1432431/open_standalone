@@ -1,14 +1,13 @@
 # Open Standalone
 
-The complete territory strategy game—including its page markup, styles, map rendering, and gameplay—is contained in `script.js`.
+A standalone territory strategy game. The entire application is contained in `index.html`—HTML, CSS, and JavaScript—so no separate source files are required.
 
 ## Run
 
-Open `index.html` in a browser. No dependencies or network connection are required.
+Open `index.html` directly in a browser, or serve the repository:
 
-## Controls
+```bash
+python3 -m http.server 8080
+```
 
-- Click neutral or enemy territories to attack.
-- Adjust troop strength with the left-side slider.
-- Enable auto expansion from the right-side panel.
-- Use **New game** to reset the map and resources.
+Then visit `http://localhost:8080`.
